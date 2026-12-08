@@ -1,0 +1,59 @@
+{
+  "descripcion": "Escenarios reproducibles para comparar agentes en la simulacion educativa.",
+  "pasos": 60,
+  "repeticiones": 20,
+  "semillas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "casos_mamdani": [
+    {
+      "distancia": 4,
+      "obstaculo": false,
+      "carril_visible": true,
+      "resultado_esperado": "frenado fuerte"
+    },
+    {
+      "distancia": 14,
+      "obstaculo": false,
+      "carril_visible": true,
+      "resultado_esperado": "precaucion / frenado segun umbral"
+    },
+    {
+      "distancia": 35,
+      "obstaculo": false,
+      "carril_visible": true,
+      "resultado_esperado": "sin frenado"
+    },
+    {
+      "distancia": 35,
+      "obstaculo": true,
+      "carril_visible": true,
+      "resultado_esperado": "frenado fuerte"
+    },
+    {
+      "distancia": 35,
+      "obstaculo": false,
+      "carril_visible": false,
+      "resultado_esperado": "frenado fuerte"
+    }
+  ]
+}

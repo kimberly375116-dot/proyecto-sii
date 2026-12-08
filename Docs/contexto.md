@@ -1,19 +1,12 @@
-1. Funcionalidad: Ayuda a mantener el carril, controlar la velocidad y detectar posibles obstáculos durante la conducción.
+# Contexto del sistema inteligente Tesla
 
-2. Objetivo: Mejorar la seguridad vial y apoyar al conductor en diferentes situaciones de tráfico.
-
-3. Fuentes de datos: Imágenes captadas por las cámaras ubicadas alrededor del vehículo.
-
-4. Procesamiento de información: Analiza las imágenes para identificar vehículos, carriles, obstáculos y señales de tránsito.
-
-5. Toma de decisiones: Determina cuándo ajustar la velocidad, mantener la distancia o corregir la dirección.
-
-6. Actuación: Puede intervenir en los frenos, la velocidad y la dirección, según la función utilizada.
-
-7. Entorno de operación: Calles, carreteras, tráfico, vehículos, peatones y diferentes condiciones climáticas.
-
-8. Limitaciones: La lluvia intensa, la poca visibilidad y las cámaras obstruidas pueden afectar su funcionamiento.
-
-9. Supervisión humana: El conductor debe permanecer atento y preparado para tomar el control del vehículo.
-
-10. Adaptación: El sistema procesa continuamente la información del entorno y algunas funciones pueden actualizarse mediante software.
+1. **Funcionalidad:** simula la detección de distancia, obstáculos y visibilidad del carril para decidir si el vehículo debe frenar.
+2. **Objetivo:** comparar un agente reactivo simple con un agente basado en modelo que incorpora inferencia difusa Mamdani.
+3. **Fuentes de datos:** datos simulados de distancia, obstáculo y visibilidad del carril. No se utilizan cámaras físicas.
+4. **Procesamiento:** el agente basado en modelo recuerda la distancia anterior y el controlador Mamdani calcula el grado de frenado a partir de conjuntos difusos.
+5. **Toma de decisiones:** aplica reglas difusas para determinar si corresponde no frenar, frenar moderadamente o frenar fuertemente.
+6. **Actuación:** la simulación modifica la velocidad y la distancia cuando el agente decide frenar o continuar.
+7. **Entorno:** carretera simulada con distancia de seguridad en un universo de 0 a 50 metros, obstáculos y visibilidad del carril.
+8. **Limitaciones:** no representa el sistema comercial real de Tesla; no procesa video, peatones, señales ni clima de forma directa. Los resultados dependen de los parámetros y escenarios simulados.
+9. **Supervisión humana:** el programa es una práctica académica y no debe utilizarse para controlar un vehículo real.
+10. **Adaptación:** el agente basado en modelo conserva la distancia anterior y utiliza las reglas difusas para ajustar su decisión.
