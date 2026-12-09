@@ -1,8 +1,9 @@
-P – Medida de desempeño
-Seguridad, distancia adecuada, control de velocidad y permanencia en el carril.
-E – Entorno
-Carreteras, vehículos, peatones, señales, obstáculos y clima.
-A – Actuadores
-Frenos, aceleración y dirección.
-S – Sensores
-Cámaras que captan imágenes y detectan elementos del entorno.
+# PEAS – Sistema inteligente de conducción Tesla (simulación)
+
+**P – Medida de desempeño:** minimizar colisiones y situaciones peligrosas, mantener una distancia segura y evitar frenados innecesarios. En el programa se mide mediante penalizaciones, número de colisiones y número de frenados.
+
+**E – Entorno:** carretera simulada con distancia respecto a otro vehículo, presencia de obstáculos y visibilidad del carril. El contexto general contempla vehículos, peatones, señales y condiciones climáticas, aunque no todos están implementados en el código.
+
+**A – Actuadores:** frenos y control de aceleración/velocidad. La dirección se menciona en el contexto general, pero no está simulada en el programa actual.
+
+**S – Sensores:** cámaras simuladas mediante los datos de distancia, presencia de obstáculos y visibilidad del carril. No se conecta una cámara física ni un sensor real.
